@@ -1,26 +1,56 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Arpan.M&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Indie%20Developer%20%E2%80%A2%20Malware%20Analyst%20%E2%80%A2%20Red%20Team%20Student%20%E2%80%A2%20STEM%20Student&descAlignY=60"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Arpan.M&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Quant%20Enthusiast%20%E2%80%A2%20Offensive%20Security%20Researcher%20%E2%80%A2%20Systems%20Researcher&descAlignY=60"/>
 </p>
 
+ Hey, I'm Arpan
 
-# 💫 About Me:
-Hey, I'm Arpan 👋<br>A student passionate about Physics, Mathematics, and Computer Science <br><br>■ I love solving complex problems and breaking things down logically<br>□ Currently learning Python and diving into low-level & system concepts<br>■ Exploring amateur rocketry and goal to build my own flight computer<br>□ Interested in Digital Art, Game Development, Music and Machine Learning<br><br>● Mastering Python (core + problem solving)<br>● Learning C Languages & Bash <br>● Understanding algorithms <br>● Building real-world projects from scratch<br>☆ Learning Web Security & Penetration Testing (Red Team) with a focus on ethical hacking and secure coding | Labs: Hack The Box (HTB), TryHackMe, PortSwigger Web Security Academy, Cisco Skills for All <br> ♡ Studying Reverse Engineering, Malware Analysis & Rootkit Internals in Ethical and Controlled Lab Environments
+Quant Enthusiast • Offensive Security & Low-Level Systems Researcher • Indie Developer
+
+I'm a 17 y/o and  student interested in Mathematics, Physics, and Computer Science. I enjoy understanding systems, solving complex problems, and building things from scratch.
+
+ Currently Exploring
+
+- Quantitative Finance: Mathematical modelling, market analysis & TradingView Pine Script.
+- Cybersecurity: Red Teaming, Web security, Malware development & analyst, Exploit development & Research and Vulnerability Research.
+- Competitive Programming: C++17, Rust, Python & JavaScript.
+- Systems & Research: Low-level programming, reverse engineering & computer architecture.
+- Development: Building independent projects and experimenting with new technologies.
 
 
-## ♡ Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Kernal_arp ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:roftit26@gmail.com) 
+Tech Stack
 
-## Note
-Project's are developed by me, I’m a 16-year-old student currently learning programming. While I do my best to write correct and clean code, there may still be mistakes or areas that need improvement.
-I would really appreciate any constructive feedback, suggestions, or contributions to help me learn and grow.
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" width="40" height="40" alt="Rust"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40" alt="Bash"/>
+</p>C++17 · Rust · Python · JavaScript · Bash · Pine Script
+
+
+
+
+Platforms & Practice
+
+- Hack The Box
+- TradingView
+- Competitive Programming ~> Codeforces
+- PortSwigger Web Security Academy
+
+♡ Connect
+
+[![Discord](https://img.shields.io/badge/Connect-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/Arpan_26)
+
+A Note
+ 
+Everything here is part of my learning and development journey. I value clean code, independent problem-solving, constructive criticism, and continuous improvement.
+
 
 ## Contribution Snake :3 
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Arpacode/Arpacode/output/github-contribution-grid-snake.svg" alt="snake animation">
 </p>
-
-##I HATE VIBE CODERS 🙂😤
 
 
 <p align="center">
