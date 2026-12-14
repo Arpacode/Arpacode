@@ -25,9 +25,10 @@ Tech Stack
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="40" height="40" alt="Bash"/>
-  <img src="https://jsdelivr.net" width="32" height="32" alt="Pine Script" />
+  <img src="./pine-script.svg" width="32" height="32" alt="Pine Script" />
 
-</p>C++17 · Rust · Python · JavaScript · Bash · Pine Script
+C++17 · Rust · Python · JavaScript · Bash · Pine Script
+</p>
 
 
 Platforms & Practice
